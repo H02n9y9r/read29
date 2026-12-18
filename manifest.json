@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "阅读翻页 · 29 分钟",
+  "version": "1.2.1",
+  "description": "统计前台累计阅读时间，每隔 29 分钟自动点击下一页，持续循环。",
+  "content_scripts": [
+    {
+      "matches": ["https://hd.yjsexam.com/*"],
+      "include_globs": ["https://hd.yjsexam.com:7935/*"],
+      "js": ["read29.user.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
