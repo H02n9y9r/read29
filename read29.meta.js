@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         阅读翻页 · 29 分钟
 // @namespace    local.read29
-// @version      1.3.0
+// @version      1.3.1
 // @description  在本地累计阅读页打开时间（含后台），每隔 29 分钟自动点击下一页。
 // @match        https://hd.yjsexam.com/*
 // @run-at       document-end
